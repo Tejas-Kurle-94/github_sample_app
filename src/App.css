@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #19e65e;
+  --color-background-light: #f6f8f6;
+  --color-background-dark: #112116;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #1a2c22;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background-color: #334155;
+}
